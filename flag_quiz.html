@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="vi">
@@ -48,3 +49,76 @@
     <script src="js/flag-quiz.js"></script>
 </body>
 </html>
+=======
+<!DOCTYPE html>
+<head>
+    <meta charset="utf-8">
+    <title>Đố vui cờ và bản đồ</title>
+    <meta name="claude:search" content="Bản demo ba màn hình đố vui địa lý bằng tiếng Việt: đoán cờ quốc gia trong 6 lượt, tìm nước trên sơ đồ Đông Nam Á, và bảng xếp hạng. Giống Flagle và Seterra.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap">
+<style>
+:root{--bg:#eef2f7;--card:#fff;--ink:#111c2e;--mute:#5a6578;--line:#d5dce8;--blue:#1f4fd8;--onblue:#fff;--yel:#ffd23f;--ok:#12805c;--bad:#c23a3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1624;--card:#18223a;--ink:#eaf0fb;--mute:#9aa7bf;--line:#2b3955;--blue:#7ea0ff;--onblue:#0f1624;--ok:#4cc79b;--bad:#ff8a8a}}
+:root[data-theme="dark"]{--bg:#0f1624;--card:#18223a;--ink:#eaf0fb;--mute:#9aa7bf;--line:#2b3955;--blue:#7ea0ff;--onblue:#0f1624;--ok:#4cc79b;--bad:#ff8a8a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:16px}
+nav{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:16px}
+nav button{flex:1;border:0;background:none;color:var(--mute);font:500 14px "Be Vietnam Pro",sans-serif;padding:10px 4px;border-radius:10px;cursor:pointer}
+nav button[aria-current="page"]{background:var(--blue);color:var(--onblue)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px}
+h2{font-size:18px;margin:0 0 8px}
+p{margin:0 0 12px}
+.mute{color:var(--mute);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.btn{border:0;background:var(--blue);color:var(--onblue);font:500 15px "Be Vietnam Pro",sans-serif;padding:11px 18px;border-radius:12px;cursor:pointer}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mode{width:100%;text-align:left;display:block;cursor:pointer;color:var(--ink);font:inherit}
+.mode b{display:block;font-size:17px}
+.flag{position:relative;aspect-ratio:3/2;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.flag .star{position:absolute;inset:0;display:grid;place-items:center;color:#ffde00;font-size:56px;line-height:1}
+.veil{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:2px}
+.veil i{background:var(--line);display:grid;place-items:center;color:var(--mute);font-style:normal;font-weight:700}
+.veil i.open{background:transparent}
+.in{display:flex;gap:8px;margin:12px 0}
+.in input{flex:1;min-width:0;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.hist div{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.pill{font-weight:500;font-size:14px}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:8px 0 12px}
+.bar span{display:block;height:100%;background:var(--blue)}
+.map{position:relative;aspect-ratio:10/11;background:var(--card);border:1px solid var(--line);border-radius:16px;margin:12px 0}
+.map button{position:absolute;border:1px solid var(--line);background:var(--bg);color:var(--mute);border-radius:10px;font:500 12px "Be Vietnam Pro",sans-serif;cursor:pointer;padding:2px}
+.map button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.map button.bad{background:var(--bad);color:#fff;border-color:var(--bad)}
+.map button.hint{background:var(--yel);color:#111c2e;border-color:var(--yel)}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{border:1px solid var(--line);background:none;color:var(--ink);font:500 14px "Be Vietnam Pro",sans-serif;padding:8px 14px;border-radius:20px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lb div{display:grid;grid-template-columns:32px 1fr auto;gap:8px;padding:10px 4px;border-top:1px solid var(--line);font-size:15px}
+.lb .me{background:var(--yel);color:#111c2e;border-radius:10px;border:0;font-weight:500}
+.big{font-size:40px;font-weight:700;line-height:1.1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+    <main>
+        <nav id="nav" aria-label="Chính">
+            <button data-go="home" aria-current="page">Trang chủ</button>
+            <button data-go="flag">Đoán cờ</button>
+            <button data-go="map">Bản đồ</button>
+            <button data-go="rank">Xếp hạng</button>
+        </nav>
+        
+    <section id="view"><h1>Đố vui địa lý</h1><p class="mute">Hai trò chơi, một bảng xếp hạng. Chọn một trò để bắt đầu.</p>
+        <button class="card mode" data-go="flag"><b>Đoán cờ</b>6 lá cờ, mỗi lá có 6 lượt đoán. Mỗi lượt sai sẽ mở thêm một ô cờ. Đoán càng sớm, điểm càng cao.</button>
+        <button class="card mode" data-go="map"><b>Tìm trên bản đồ</b>Bấm đúng nước được hỏi. Sai 3 lần thì đáp án hiện ra và câu đó không được tính.</button>
+        <button class="card mode" data-go="rank"><b>Bảng xếp hạng</b>Điểm cao nhất của mỗi người, bằng điểm thì ai nhanh hơn xếp trên.</button>
+</section>
+
+    </main>
+</body>
+>>>>>>> f8a817a (Thay doi giao dien quiz)
