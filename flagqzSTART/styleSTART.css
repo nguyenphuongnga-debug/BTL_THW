@@ -1,7 +1,5 @@
-
-   //1. CÀI ĐẶT CHUNG
-
- {
+//1. CÀI ĐẶT CHUNG
+* {
     box-sizing: border-box;
 }
 
@@ -27,9 +25,10 @@ body {
     flex-direction: column;
     background: var(--page-bg);
 }
- 
-   //2. THANH ĐIỀU HƯỚNG
- 
+
+
+  // 2. THANH ĐIỀU HƯỚNG
+
 .site-header {
     height: 64px;
     padding: 0 34px;
@@ -58,39 +57,13 @@ body {
     line-height: 1;
 }
 
-   //2. THANH ĐIỀU HƯỚNG
-
-.site-header {
-    height: 64px;
-    padding: 0 34px;
-    display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
-    align-items: center;
-    gap: 20px;
-    background: #fff;
-    border-bottom: 1px solid #e5eaf1;
-}
-.brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: #102b50;
-    text-decoration: none;
-    font-size: 17px;
-    font-weight: 700;
-    white-space: nowrap;
-}
-.brand-icon {
-    color: var(--primary);
-    font-size: 23px;
-    line-height: 1;
-}
 .main-nav {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: clamp(12px, 2.2vw, 34px);
 }
+
 .main-nav a,
 .login-link {
     color: #34445c;
@@ -136,7 +109,8 @@ body {
     cursor: pointer;
 }
 
-  // 3. KHU VỰC CHÍNH
+
+   //3. KHU VỰC CHÍNH
 
 .main-content {
     flex: 1;
@@ -156,6 +130,7 @@ body {
     border-radius: 14px;
     box-shadow: 0 2px 8px rgba(15, 35, 65, 0.025);
 }
+
 .quiz-card h1 {
     margin: 0;
     color: #18345b;
@@ -164,3 +139,116 @@ body {
     font-weight: 700;
 }
 
+.title-underline {
+    width: 220px;
+    height: 15px;
+    margin: 8px 0 29px;
+    border-radius: 3px;
+    background: #e5e9ef;
+    position: relative;
+}
+
+.title-underline span {
+    position: absolute;
+    inset: 0;
+    text-align: center;
+    color: #8a96a7;
+    font-size: 9px;
+    line-height: 15px;
+}
+
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.orange-dot {
+    width: 8px;
+    height: 8px;
+    display: inline-block;
+    border-radius: 50%;
+    background: #ff704d;
+}
+
+.scope-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.scope-btn {
+    min-height: 39px;
+    padding: 0 15px;
+    border: 1px solid #dce3ed;
+    border-radius: 22px;
+    background: #fff;
+    color: #65748b;
+    font-size: 11px;
+    cursor: pointer;
+    transition: .15s ease;
+}
+
+.scope-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.scope-btn.selected {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: #fff;
+}
+
+.quiz-settings {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 21px;
+    font-size: 13px;
+}
+
+.quiz-settings strong {
+    font-weight: 700;
+}
+
+.answer-setting {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 13px;
+    border-radius: 5px;
+    background: #f0f2f6;
+    color: #7c8798;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.answer-setting input {
+    accent-color: var(--primary);
+    margin: 0;
+}
+
+.start-button {
+    width: 100%;
+    min-height: 54px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-note {
+    margin: 18px 0 0;
+    text-align: center;
+    color: #7770d9;
+    font-size: 10px;
+}
