@@ -1,7 +1,7 @@
-/* 
-   1. CÀI ĐẶT CHUNG
- */
-* {
+
+   //1. CÀI ĐẶT CHUNG
+
+ {
     box-sizing: border-box;
 }
 
@@ -27,9 +27,9 @@ body {
     flex-direction: column;
     background: var(--page-bg);
 }
-/* 
-   2. THANH ĐIỀU HƯỚNG
- */
+ 
+   //2. THANH ĐIỀU HƯỚNG
+ 
 .site-header {
     height: 64px;
     padding: 0 34px;
@@ -56,4 +56,38 @@ body {
     color: var(--primary);
     font-size: 23px;
     line-height: 1;
+}
+
+   //2. THANH ĐIỀU HƯỚNG
+
+.site-header {
+    height: 64px;
+    padding: 0 34px;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    border-bottom: 1px solid #e5eaf1;
+}
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #102b50;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.brand-icon {
+    color: var(--primary);
+    font-size: 23px;
+    line-height: 1;
+}
+.main-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(12px, 2.2vw, 34px);
 }
