@@ -91,3 +91,76 @@ body {
     align-items: center;
     gap: clamp(12px, 2.2vw, 34px);
 }
+.main-nav a,
+.login-link {
+    color: #34445c;
+    text-decoration: none;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.main-nav a.active {
+    color: var(--primary);
+    font-weight: 700;
+    border-bottom: 2px solid var(--primary);
+    padding: 8px 0 6px;
+}
+
+.account-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+.register-link {
+    padding: 9px 15px;
+    color: #fff;
+    background: var(--primary);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.register-link:hover,
+.start-button:hover {
+    background: var(--primary-dark);
+}
+
+.theme-button {
+    border: 0;
+    background: transparent;
+    color: var(--primary);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+  // 3. KHU VỰC CHÍNH
+
+.main-content {
+    flex: 1;
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 20px;
+}
+
+.quiz-card {
+    width: min(620px, 100%);
+    min-height: 466px;
+    padding: 68px 38px 34px;
+    background: #fff;
+    border: 1px solid #dce3ec;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(15, 35, 65, 0.025);
+}
+.quiz-card h1 {
+    margin: 0;
+    color: #18345b;
+    font-size: 24px;
+    line-height: 1.35;
+    font-weight: 700;
+}
+
