@@ -1,6 +1,6 @@
-
+// ================================
 // 1. CHỌN PHẠM VI CHƠI
-
+// ================================
 const scopeButtons = document.querySelectorAll(".scope-btn");
 let selectedScope = "Toàn thế giới";
 
@@ -18,8 +18,10 @@ scopeButtons.forEach(function (button) {
         selectedScope = button.dataset.scope;
     });
 });
-// 2. NÚT BẮT ĐẦU CHƠI
 
+// ================================
+// 2. NÚT BẮT ĐẦU CHƠI
+// ================================
 const startButton = document.getElementById("start-button");
 const loginNote = document.getElementById("login-note");
 const showHint = document.getElementById("show-hint");
