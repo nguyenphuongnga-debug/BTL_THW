@@ -1,1 +1,293 @@
-Trang chủ & Quốc gia tiêu biểu
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Trang chủ</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/index.css">
+    <style>
+        footer {
+            background-color: #031f36;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="home">
+        <nav class="navbar navbar-expand-lg fw-bold">
+            <div class="container">
+                <img src="assets/images/logo.png" height="48" alt="WorldExplorer">
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active text-decoration-underline link-offset-3 text-primary"
+                                href="index.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link active" href="countries.html">Quốc gia</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="wishlist.html">Wishlist</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="flag-quiz.html">Đố vui</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="leaderboard.html">Xếp hạng</a></li>
+                    </ul>
+
+                    <div class="d-flex gap-2">
+                        <a href="login.html"
+                            class="btn btn-outline-secondary border-secondary-subtle text-dark bg-white fw-bold px-4 py-2 rounded-3">
+                            Đăng nhập
+                        </a>
+                        <a href="register.html" class="btn btn-primary fw-bold px-4 py-2 rounded-3">
+                            Đăng ký
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="text-black d-flex align-items-center">
+            <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
+            <div class="container">
+                <div class="card hero-card">
+                    <div class="card-body">
+                        <h4 class="card-title">Khám phá thế giới qua từng quốc gia</h4>
+                        <p class="card-subtitle text-body-secondary mb-3">Tra cứu quốc gia, lưu điểm đến mơ ước, thử tài
+                            đoán cờ.</p>
+                        <a class="icon-link btn btn-warning btn-md " href="countries.html">
+                            Chi tiết
+                            <svg xmlns="http://www.w3.org/2000/svg" class="bi" viewBox="0 0 16 16" aria-hidden="true">
+                                <path
+                                    d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Chucnang">
+            <!-- Taoj card cac chuc nang chinh -->
+            <div class="container py-4">
+                <h2>Bạn có thể làm gì ở đây</h2>
+                <p class="text-body-secondary">Ba chức năng chính của trang.</p>
+                <div class="row g-3 mt-4">
+                    <div class="col mb-4">
+                        <div class="card h-100 ">
+                            <div class="card-body">
+                                <div class="position-relative">
+
+                                    <img src="assets/images/glass.png" height="70">
+                                </div>
+                                <h5 class="card-title">Tra cứu quốc gia </h5>
+                                <p class="card-text">Cờ, thủ đô, dân số, ngôn ngữ, tiền tệ</p>
+                                <a class="nav-link active text-primary" href="countries.html">Xem danh sách</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100 ">
+                            <div class="card-body">
+                                <div class="position-relative">
+
+                                    <img src="assets/images/icons8-heart-50.png" height="70">
+                                </div>
+                                <h5 class="card-title">Điểm đến mơ ước </h5>
+                                <p class="card-text">Lưu những nơi bạn muốn đến.</p>
+                                <a class="nav-link active text-primary" href="wishlist.html">Mở wishlist</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="position-relative">
+
+                                    <img src="assets/images/icons8-flag-50.png" height="70">
+                                </div>
+                                <h5 class="card-title">Đố vui đoán cờ </h5>
+                                <p class="card-text">Thử tài và lên bảng xếp hangk</p>
+                                <a class="nav-link active text-primary" href="flag-quiz.html">Chơi ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section class="bg-continents py-5 ">
+            <!--Khám phá theo châu lục-->
+            <div class="container ">
+                <h2>Khám phá theo châu lục</h2>
+                <p class="text-body-secondary">Chọn một châu lục để xem các quốc gia</p>
+                <div class="d-flex gap-3">
+                    <a href="countries.html"
+                        class="btn btn-outline-secondary border-secondary-subtle text-dark bg-white fw-semibold px-3 py-2 rounded-pill">
+                        Châu Á
+                    </a>
+                    <a href="countries.html"
+                        class="btn btn-outline-secondary border-secondary-subtle text-dark bg-white fw-semibold px-3 py-2 rounded-pill">
+                        Châu Âu
+                    </a>
+                    <a href="countries.html"
+                        class="btn btn-outline-secondary border-secondary-subtle text-dark bg-white fw-semibold px-3 py-2 rounded-pill">
+                        Châu Phi
+                    </a>
+                    <a href="countries.html"
+                        class="btn btn-outline-secondary border-secondary-subtle text-dark bg-white fw-semibold px-3 py-2 rounded-pill">
+                        Châu Mỹ
+                    </a>
+                    <a href="countries.html"
+                        class="btn btn-outline-secondary border-secondary-subtle text-dark bg-white fw-semibold px-3 py-2 rounded-pill">
+                        Châu Đại Dương
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="qgtieubieu">
+            <!-- Các quốc gia tiêu biểu -->
+            <div class="container py-4">
+                <h2 class="mt-4 mb-4">Quốc gia tiêu biểu</h2>
+                <div class="row row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                    <div class="col mb-4">
+                        <div class="card h-100 ">
+                            <div class="card-body">
+                                <div class="position-relative">
+                                    <img src="assets/images/Flag_of_Vietnam.svg" height="150" class="flagimg">
+                                </div>
+                                <h5 class="card-title mt-4">Việt Nam</h5>
+                                <p class="card-text">Thủ đô: Hà Nội</p> 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100 ">
+                            <div class="card-body">
+                                <div class="position-relative">
+
+                                    <img src="assets/images/Flag_of_Japan.svg" height="150" class="flagimg">
+                                </div>
+
+                                <h5 class="card-title mt-4">Nhật Bản</h5>
+                                <p class="card-text">Thủ đô: Tokyo</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img src="assets/images/Flag_of_France.svg" height="150" class="flagimg">
+
+                                <h5 class="card-title mt-4">Pháp</h5>
+                                <p class="card-text">Thủ đô: Paris </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img src="assets/images/Flag_of_Brazil.svg" height="150" class="flagimg">
+
+                                <h5 class="card-title mt-4">Brazil</h5>
+                                <p class="card-text">Thủ đô: Brasília </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img src="assets/images/Flag_of_Italy.svg" height="150" class="flagimg">
+
+                                <h5 class="card-title mt-4">Ý</h5>
+                                <p class="card-text">Thủ đô: Rome </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img src="assets/images/Flag_of_Egypt.svg" height="150" class="flagimg">
+
+                                <h5 class="card-title mt-4">Ai Cập</h5>
+                                <p class="card-text">Thủ đô: Cairo </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img src="assets/images/Flag_of_Canada.svg" height="150" class="flagimg">
+
+                                <h5 class="card-title mt-4">Canada</h5>
+                                <p class="card-text">Thủ đô: Ottawa </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <img src="assets/images/Flag_of_Australia.svg" height="150" class="flagimg">
+
+                                <h5 class="card-title mt-4">Úc</h5>
+                                <p class="card-text">Thủ đô:Canberra </p>
+                            </div>
+                        </div>
+                    </div>
+        </section>
+
+        <section class="bg-goiy py-5 ">
+            <!--Goi y tao tai khoan-->
+            <div class="container text-center ">
+                <h2>Tạo tài khoản để lưu dữ liệu</h2>
+                <p class="text-body-secondary">Đồng bộ wishlist trên mọi thiết bị và đưa điểm của bạn lên bảng xếp hạng.
+                </p>
+                <div class="d-flex gap-3 justify-content-center">
+                    <a href="register.html" class="btn btn-primary fw-medium px-4 py-2 rounded-3">
+                        Đăng ký
+                    </a>
+                    <a href="login.html"
+                        class="btn btn-outline-primary border-secondary-subtle fw-medium text-primary bg-white px-4 py-2 rounded-3">
+                        Đăng nhập
+                    </a>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="mt-4 py-4">
+        <div class="container-fluid text-white">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <h5>WorldExplorer</h5>
+                    <p class="text-white-50 mb-0">Tra cứu quốc gia, lưu điểm đến mơ ước, thử tài đoán cờ.</p>
+                </div>
+                <div>
+                    <h5>Khám phá</h5>
+                    <p class="text-white-50 mb-0">Trang chủ</p>
+                    <p class="text-white-50 mb-0">Danh sách quốc gia</p>
+                    <p class="text-white-50 mb-0">Wishlist</p>
+                    <p class="text-white-50 mb-0">Đố vui đoán cờ</p>
+                    <p class="text-white-50 mb-0">Bảng xếp hạng</p>
+                </div>
+                <div>
+                    <h5>Dữ liệu</h5>
+                    <p class="text-white-50 mb-0">Nguồn: REST Countries API</p>
+                    <p class="text-white-50 mb-0">Dân số và tiền tệ có thể thay đổi theo năm.</p>
+                </div>
+                <div>
+                    <h5>Liên hệ</h5>
+                    <p class="text-danger mb-0">Góp ý / báo lỗi dữ liệu</p>
+                    <p class="text-white-50 mb-0">contact@worldexplorer.vn</p>
+                    <p class="text-white-50 mb-0">Nhóm thực hiện : 18</p>
+                </div>
+            </div>
+            <hr class="border-white-50">
+            <p class="text-center small mb-0">© 2026 WorldExplorer. Dữ liệu từ REST Countries API.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
